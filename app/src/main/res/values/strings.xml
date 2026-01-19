@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="entrance">Вход</string>
+    <string name="email">Email</string>
+    <string name="email_example">example@gmail.com</string>
+    <string name="password">Пароль</string>
+    <string name="write_password">Введите пароль</string>
+    <string name="no_account_registration">Нет аккаунта? Регистрация</string>
+    <string name="forgot_password">Забыл пароль</string>
+    <string name="price_format">%1$s ₽</string>
+    <string name="main">Главная</string>
+    <string name="favorite">Избранное</string>
+    <string name="account">Аккаунт</string>
+    <string name="search_input_hint">Search courses...</string>
+    <string name="add_date">По дате добавления</string>
+    <string name="more_info">Подробнее</string>
+</resources>

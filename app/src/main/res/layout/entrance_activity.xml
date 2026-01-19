@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/entranceActivity"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/leftGuideLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="@dimen/margin_16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/rightGuideLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="@dimen/margin_16dp" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/entranceText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/entrance"
+        android:layout_marginTop="@dimen/margin_100dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        style="@style/titleText"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/emailText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/email"
+        android:letterSpacing="0.015"
+        android:layout_marginTop="@dimen/margin_28dp"
+        app:layout_constraintTop_toBottomOf="@id/entranceText"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        style="@style/subNameText"/>
+
+    <EditText
+        android:id="@+id/inputEmailText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/margin_40dp"
+        android:imeOptions="actionDone"
+        android:singleLine="true"
+        android:hint="@string/email_example"
+        android:background="@drawable/input_field_background"
+        android:maxLines="1"
+        android:textColorHint="@color/light_white"
+        android:letterSpacing="0.025"
+        android:layout_marginTop="@dimen/margin_8dp"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine"
+        app:layout_constraintTop_toBottomOf="@id/emailText"
+        style="@style/regularText" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/passwordText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/password"
+        android:letterSpacing="0.015"
+        android:layout_marginTop="@dimen/margin_16dp"
+        app:layout_constraintTop_toBottomOf="@id/inputEmailText"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        style="@style/subNameText"/>
+
+    <EditText
+        android:id="@+id/inputPasswordText"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/margin_40dp"
+        android:imeOptions="actionDone"
+        android:singleLine="true"
+        android:hint="@string/write_password"
+        android:background="@drawable/input_field_background"
+        android:maxLines="1"
+        android:textColorHint="@color/light_white"
+        android:letterSpacing="0.025"
+        android:layout_marginTop="@dimen/margin_8dp"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine"
+        app:layout_constraintTop_toBottomOf="@id/passwordText"
+        style="@style/regularText" />
+
+    <Button
+        android:id="@+id/entireButton"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/margin_40dp"
+        android:background="@drawable/entire_button_background"
+        android:text="@string/entrance"
+        android:textSize="14sp"
+        android:textAllCaps="false"
+        android:letterSpacing="0.01"
+        android:layout_marginTop="@dimen/margin_24dp"
+        app:backgroundTint="@null"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine"
+        app:layout_constraintTop_toBottomOf="@id/inputPasswordText"
+        style="@style/subNameText"/>
+    
+    <FrameLayout
+        android:id="@+id/actionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_16dp"
+        app:layout_constraintTop_toBottomOf="@id/entireButton"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine" >
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/noAccountRegistrationText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:text="@string/no_account_registration"
+            android:letterSpacing="0.04"
+            style="@style/semiBoldText" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/margin_23dp"
+            android:text="@string/forgot_password"
+            android:textColor="@color/green"
+            android:letterSpacing="0.04"
+            style="@style/semiBoldText" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/gray2"
+        android:layout_marginTop="@dimen/margin_32dp"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine"
+        app:layout_constraintTop_toBottomOf="@id/actionText"/>
+
+    <LinearLayout
+        android:id="@+id/socialButtons"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/margin_40dp"
+        android:layout_marginTop="@dimen/margin_32dp"
+        app:layout_constraintTop_toBottomOf="@id/divider"
+        app:layout_constraintStart_toStartOf="@id/leftGuideLine"
+        app:layout_constraintEnd_toEndOf="@id/rightGuideLine" >
+
+        <ImageButton
+            android:id="@+id/vkButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/margin_40dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/margin_8dp"
+            android:background="@drawable/vk_button_background"
+            android:src="@drawable/vk_icon"/>
+
+        <ImageButton
+            android:id="@+id/okButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/margin_40dp"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/margin_8dp"
+            android:background="@drawable/ok_button_background"
+            android:src="@drawable/ok_icon" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

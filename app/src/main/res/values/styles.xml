@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="titleText" >
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+
+    <style name="regularText" >
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+
+    <style name="mediumText" >
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textFontWeight">500</item>
+    </style>
+    
+    <style name="subNameText" >
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textFontWeight">500</item>
+    </style>
+    
+    <style name="semiBoldText" >
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+
+    <style name="activeText" >
+        <item name="android:textColor">@color/green</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="inactiveText" >
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="CustomBottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bottom_nav_background</item>
+        <item name="itemActiveIndicatorStyle">@style/App.Custom.Indicator</item>
+        <item name="itemIconTint">@drawable/bottom_nav_selector</item>
+        <item name="itemTextColor">@drawable/bottom_nav_selector</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="App.Custom.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:drawable">@drawable/item_oval_background</item>
+        <item name="android:color">@color/light_gray</item>
+    </style>
+
+    <style name="imageCorners" >
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/margin_12dp</item>
+    </style>
+
+    <style name="inactiveTextSpacing" >
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="activeTextSpacing" >
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+</resources>
+
+
+
+
